@@ -23,89 +23,73 @@ An interactive seven-page dashboard enables users to explore retail performance 
 
 ## 📊 Dashboard Pages
 
-### 1. Sales Analytics
+### 1. Sales sheet
 **KPI**
 - Total Sales
-- Total Profit
-- Total Quantity
+- YoY Growth
+- AOV
 - Total Orders
-- Average Discount
 
 **Visualizations**
 - Sales by Category
-- Sales by Sub-Category
-- Yearly and Monthly Sales Trend
-- Sales by Region
-- Sales by Segment
+- Top 10 cities by sale
+- Monthly Sales Trend
 
-**Objective:** Evaluate overall sales performance, category demand, and regional distribution.
+**Objective:** Evaluate overall sales performance, monthly demand, and regional distribution.
 
-### 2. Sales Sheet
-**KPI**
-- Total Orders
-- Total Customers
-- Total Products
+<img width="1321" height="724" alt="AdobeExpressPhotos_62f37a406c9e41c1b3a4ad52a817587e_CopyEdited" src="https://github.com/user-attachments/assets/03e6d8bd-9bbe-47f0-9825-798b122e5800" />
 
-**Visualizations**
-- Detailed Sales Transaction Table
-- Order Date vs Ship Date Matrix
-
-**Objective:** Provide granular order-level data for auditing and validation.
-
-### 3. Profit Margin Analysis
+### 2. Profit Margin Analysis
 **KPI**
 - Total Profit
 - Profit Margin %
 - Loss-Making Orders
-- Average Profit per Order
 
 **Visualizations**
-- Profit by Category
 - Profit by Sub-Category
-- Discount vs Profit Scatter
-- Profit by Region and State
+- Discount vs Profit 
+- Profit trend by year
 
 **Objective:** Analyze profitability, identify loss-making products, and evaluate discount impact.
 
-### 4. Customer Analysis
+<img width="1310" height="723" alt="AdobeExpressPhotos_966255eedf624351b860bbd762098a9f_CopyEdited" src="https://github.com/user-attachments/assets/34283dcb-6853-4d02-a035-8d8c9621db4f" />
+
+### 3. Customer Analysis
 **KPI**
 - Total Customers
-- Total Profit by Customer
 - Average Sales per Customer
-- Top Customers
+- Top Customer name
 
 **Visualizations**
-- Customers by Segment (Consumer, Corporate, Home Office)
-- Profit by Segment
-- Customers by Region
-- Top 10 Customers by Profit
-- Customer Details Matrix
+- Sales by Segment (Consumer, Corporate, Home Office)
+- Saless by Region/state
+- Top 10 Customers by sales
 
 **Objective:** Understand customer segmentation, high-value customers, and segment-wise profitability.
 
-### 5. Shipping & Operations
+<img width="1297" height="717" alt="AdobeExpressPhotos_91315c45ba07440ba252364f246811db_CopyEdited" src="https://github.com/user-attachments/assets/ab69b0bd-0ec2-478d-a794-03e7a76fad1c" />
+
+### 4. Shipping & Operations
 **KPI**
-- Total Orders by Ship Mode
+- Total quantity
 - Average Delivery Days
 - Total Shipping Cost
-- Average Shipping Cost
+- Average Shipping Cost per order
 
 **Visualizations**
-- Orders by Ship Mode (Same Day, First Class, Second Class, Standard Class)
+- Sales by Ship Mode (Same Day, First Class, Second Class, Standard Class)
 - Average Delivery Days by Ship Mode
-- Shipping Cost by Ship Mode
+- Shipping Cost by category
 
 **Objective:** Evaluate shipping efficiency and operational performance across ship modes.
 
-### 6. Tooltips
-**Objective:** Provide detailed tooltips for enhanced user experience across visuals.
+<img width="1320" height="726" alt="AdobeExpressPhotos_55d391c9659943d7b737cd9107807a15_CopyEdited" src="https://github.com/user-attachments/assets/e1c62c15-944c-4c51-acde-b5349eeba571" />
 
-### 7. Same Day Reality - Main Finding Page
+### 5. Same Day Reality - Main Finding Page
 **KPI**
 - Total Same Day Orders - 2701
 - Delivered Same Day (0 days) - 441 (16.33%)
 - Late Delivery - 2260 (83.67%)
-- Average Delay Same Day - 3.2 Days
 
 **Visualizations**
 - Actual Days Taken for Same Day Promise - Column Chart (0-7 days distribution)
@@ -113,13 +97,19 @@ An interactive seven-page dashboard enables users to explore retail performance 
 
 **Objective:** Expose delivery anomaly where Same Day promise fails.
 
+<img width="1318" height="699" alt="AdobeExpressPhotos_0f19ae82759c4bab816a48447f84bcc6_CopyEdited" src="https://github.com/user-attachments/assets/d6251826-2308-4f7e-8193-620a7e57a49f" />
+
+
+### 6. Tooltips
+**Objective:** Provide detailed tooltips for enhanced user experience across visuals.
+
+
 ## 🎛️ Interactive Slicers
 - Year
-- Month / Quarter
 - Category
-- Sub-Category
+- Order priority
 - Region
-- State
+- Country
 - Segment
 - Ship Mode
 
