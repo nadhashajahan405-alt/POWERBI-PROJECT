@@ -4,7 +4,7 @@
 ## 📖 Project Overview
 The Superstore Sales Analytics project uses Microsoft Power BI to analyze US Superstore sales data and identify meaningful business insights.
 The project explores sales and profit performance, product and customer segmentation, shipping efficiency, delivery anomalies, and operational gaps. The analysis transforms a single-table raw dataset into a Star Schema model for accurate performance.
-An interactive seven-page dashboard enables users to explore retail performance using KPIs, charts, matrices, and slicers. The key finding is a Same Day delivery anomaly where **83.67% orders were delivered late**.
+An interactive seven-page dashboard enables users to explore retail performance using KPIs, charts, matrices, and slicers. The key finding is a Same Day delivery anomaly where 83.67% orders were delivered late.
 
 ## 🎯 Business Objectives
 - Analyze sales and profit performance across categories, regions, and segments.
